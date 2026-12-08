@@ -43,7 +43,7 @@ The analysis includes:
 - visualising expression across normal, TP53 wild type and TP53 mutant samples
 - combining results into a final analysis.
 
-# expression landscape 
+# Expression landscape 
 ESCA showed the highest median TOP2A expression across the 12 cancer types analysed, followed by COAD
 # Tumours vs Normal 
 
