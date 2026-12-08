@@ -1,12 +1,13 @@
-### TCGA p53 Capstone Project 
-# Project overview 
+
+# TCGA p53 Capstone Project 
+### Project overview 
 This project investigates whether gene expression responds to lost of p53 function in human tumours using patient and gene expression data from The Cancer Genome Atlas (TCGA).
 
 The analysis focuses on the gene TOP2A in Colon Adenocarcinoma (COAD). 
 
 The project consists of three notebooks covering cohort preparation, gene expression analysis and an extension investigating whether the findings hold across different cancer types. 
 
-# Research Question 
+### Research Question 
 Does TOP2A expression respond to loss of p53 function in human tumours and if so, in what direction? 
 
 ##   Notebook 01 - Cohort cleaning and description
@@ -19,7 +20,7 @@ The analysis includes
 - handling missing values and duplicate samples
 - calculating cohort characteristics for table 1
 
-# Cohort Summary 
+### Cohort Summary 
 The COAD cohort consisted of:
 | Measure | Result |
 |---|---:|
@@ -43,9 +44,9 @@ The analysis includes:
 - visualising expression across normal, TP53 wild type and TP53 mutant samples
 - combining results into a final analysis.
 
-# Expression landscape 
+### Expression landscape 
 ESCA showed the highest median TOP2A expression across the 12 cancer types analysed, followed by COAD
-# Tumours vs Normal 
+### Tumours vs Normal 
 
 TOP2A expression was significantly higher in tumour samples than in normal samples in COAD
 - median tumour expression- 4.5934
@@ -53,14 +54,14 @@ TOP2A expression was significantly higher in tumour samples than in normal sampl
 - difference- 3.965 log2 expression units
 - p value: 3.34 * 10^-108
 
-# TP53-mutant versus wild-type tumours 
+### TP53-mutant versus wild-type tumours 
 TOP2A expression was significantly higher in TP53 mutant tumours than in TP53 wild-type tumours. 
 - median mutant expression: 5.2338
 - Median wild-type expression: 3.7507
 - difference: 1.48 log2 expression units
 - p-value: 9.84 * 10^-128
 
-# Main finding 
+### Main finding 
 In COAD, TOP2A expression was significantly higher in TP53-mutant tumours than in TP53 wild-type tumours, with a median difference of 1.48 log2 expression units (P = 9.84 * 10^-128). This indicates that increased TOP2A expression is associated with TP53 mutation. 
 
 ## Notebook 03- Extension: Does the relationship hold in a different tissue
@@ -76,7 +77,7 @@ The analysis:
 - compares the direction and significance of expression differences
 
 
-# Findings 
+### Findings 
 TOP2A expression was significantly higher in TP53- mutant tumours in 10 of the 12 cancer types analysed. 
 
 All 10 significant differences were positive 
@@ -84,7 +85,7 @@ The largest expression difference was observed in LIHC (1.596 log2 expression un
 
 KICH and LGG did not show statistically significant differences. 
 
-#  Conclusion
+###  Conclusion
 
 THe findings suggest that the association between TP53 mutation and increased TOP2A expression is not speicifc to COAD and may represent a broader pattern across different tumour tissues. However, these results demonstrate an association rather than providing a direct causal relationship. 
 
@@ -94,7 +95,7 @@ The notebooks can be opened using Google colab or Jupyter Notebook
 2. run the set up cells at the beginning of each notebook
 3. run the cells in order
 
-Project structure
+### Project structure
 - 01_cohort_table.ipynb – clinical data cleaning and cohort description.
 - 02_p53_analysis.ipynb – TOP2A expression analysis and TP53 comparisons.
 - 03_extension.ipynb – cross-cancer analysis of TOP2A expression and TP53 status.
